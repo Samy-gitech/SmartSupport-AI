@@ -1,0 +1,36 @@
+# ── Python ──────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.env
+*.db
+*.sqlite3
+
+# ── Node / Frontend ──────────────────────
+node_modules/
+dist/
+dist-ssr/
+.pnpm-store/
+.parcel-cache/
+.cache/
+bundle.html
+
+# ── Logs ─────────────────────────────────
+*.log
+logs/
+
+# ── OS ───────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ──────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Misc ─────────────────────────────────
+*.zip
+.env.local
+.env.production
